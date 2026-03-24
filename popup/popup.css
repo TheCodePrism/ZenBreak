@@ -1,0 +1,179 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f2f5;
+  /* display: flex; */
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: center;
+  width: 320px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  width: 85%;
+  margin-left: auto;
+}
+
+h1 {
+  font-size: 24px;
+  color: #333333;
+  margin-bottom: 20px;
+  margin-right: 10px;
+  flex-grow: 1;
+  text-align: left;
+}
+
+.control-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.control-button {
+  background-color: #3184d5;
+  border: none;
+  color: white;
+  padding: 9px 11px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.control-button:hover {
+  background-color: #00574b;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.quote-container {
+  background-color: #e3f2fd;
+  border-left: 4px solid #1e88e5;
+  padding: 10px;
+  margin-bottom: 15px;
+  font-style: italic;
+  color: #1e88e5;
+}
+
+.reminder-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.info-container {
+  display: flex;
+  justify-content: space-between;
+  background-color: #f9f9f9;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  color: #333;
+}
+
+.label {
+  font-weight: bold;
+}
+
+.value {
+  color: #00796b;
+  margin-left: auto;
+  margin-right: 5px;
+}
+
+.scrollable-list {
+  max-height: 150px; /* Adjust the height as needed */
+  overflow-y: auto;
+}
+
+/* Custom scrollbar styles for WebKit browsers */
+.scrollable-list::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scrollable-list::-webkit-scrollbar-track {
+  background: #f0f2f5;
+  border-radius: 10px;
+}
+
+.scrollable-list::-webkit-scrollbar-thumb {
+  background-color: #00796b;
+  border-radius: 10px;
+  border: 2px solid #f0f2f5;
+}
+
+.scrollable-list::-webkit-scrollbar-thumb:hover {
+  background-color: #00574b;
+}
+
+/* Custom scrollbar styles for Firefox */
+.scrollable-list {
+  scrollbar-width: thin;
+  scrollbar-color: #00796b #f0f2f5;
+}
+
+.birthday-container, .anniversary-container {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.birthday-container h2, .anniversary-container h2 {
+  color: #ec407a;
+  margin-bottom: 10px;
+}
+
+.birthday-list, .anniversary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.birthday-item, .anniversary-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #ffffff;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.birthday-item img, .anniversary-item img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.birthday-item p, .anniversary-item p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+.birthday-container {
+  background-color: #fce4ec;
+  border-left: 4px solid #ec407a;
+}
+
+.anniversary-container {
+  background-color: #e8eaf6;
+  border-left: 4px solid #3f51b5;
+}

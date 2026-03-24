@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZenBreak</title>
+  <link rel="stylesheet" type="text/css" href="popup.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>ZenBreak</h1>
+      <div class="control-buttons">
+        <button id="stopButton" class="control-button">
+          <i class="fas fa-pause"></i>
+        </button>
+        <button id="startButton" class="control-button hidden">
+          <i class="fas fa-play"></i>
+        </button>
+      </div>
+    </div>
+    <div id="quote" class="quote-container hidden"></div>
+    <div class="reminder-section">
+      <div id="interval-container" class="info-container hidden">
+        <span class="label">Break Interval:</span> <span id="interval" class="value"></span> minutes
+      </div>
+      <div id="quote-interval-container" class="info-container hidden">
+        <span class="label">Quote Interval:</span> <span id="quote-interval" class="value"></span> minutes
+      </div>
+    </div>
+    <div id="notifications-container" class="info-container">
+      <strong>Notifications:</strong> <span id="notifications"></span>
+    </div>
+    <div id="birthday-container" class="birthday-container hidden">
+      <h2>Today's Birthdays</h2>
+      <div id="birthday-list" class="scrollable-list"></div>
+    </div>
+    <div id="anniversary-container" class="anniversary-container hidden">
+      <h2>Today's Anniversaries</h2>
+      <div id="anniversary-list" class="scrollable-list"></div>
+    </div>
+  </div>
+  <script src="../utils/storageUtil.js"></script>
+  <script src="../services/quoteService.js"></script>
+  <script src="../services/birthdayService.js"></script>
+  <script src="../services/anniversaryService.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
